@@ -1,0 +1,39 @@
+﻿@model IEnumerable<NorthwindLab.Models.Employee>
+@{ ViewData["Title"] = "Empleados"; }
+<div class="page-heading"><h1>Empleados</h1><a class="btn btn-primary" asp-action="Create">Crear registro</a></div>
+<div class="table-responsive"><table class="table table-striped"><thead><tr><th>@Html.DisplayNameFor(x => x.EmployeeId)</th>
+<th>@Html.DisplayNameFor(x => x.LastName)</th>
+<th>@Html.DisplayNameFor(x => x.FirstName)</th>
+<th>@Html.DisplayNameFor(x => x.Title)</th>
+<th>@Html.DisplayNameFor(x => x.TitleOfCourtesy)</th>
+<th>@Html.DisplayNameFor(x => x.BirthDate)</th>
+<th>@Html.DisplayNameFor(x => x.HireDate)</th>
+<th>@Html.DisplayNameFor(x => x.Address)</th>
+<th>@Html.DisplayNameFor(x => x.City)</th>
+<th>@Html.DisplayNameFor(x => x.Region)</th>
+<th>@Html.DisplayNameFor(x => x.PostalCode)</th>
+<th>@Html.DisplayNameFor(x => x.Country)</th>
+<th>@Html.DisplayNameFor(x => x.HomePhone)</th>
+<th>@Html.DisplayNameFor(x => x.Extension)</th>
+<th>@Html.DisplayNameFor(x => x.Notes)</th>
+<th>@Html.DisplayNameFor(x => x.ReportsTo)</th>
+<th>@Html.DisplayNameFor(x => x.PhotoPath)</th><th>Acciones</th></tr></thead>
+<tbody>@foreach(var item in Model){<tr><td>@Html.DisplayFor(x => item.EmployeeId)</td>
+<td>@Html.DisplayFor(x => item.LastName)</td>
+<td>@Html.DisplayFor(x => item.FirstName)</td>
+<td>@Html.DisplayFor(x => item.Title)</td>
+<td>@Html.DisplayFor(x => item.TitleOfCourtesy)</td>
+<td>@Html.DisplayFor(x => item.BirthDate)</td>
+<td>@Html.DisplayFor(x => item.HireDate)</td>
+<td>@Html.DisplayFor(x => item.Address)</td>
+<td>@Html.DisplayFor(x => item.City)</td>
+<td>@Html.DisplayFor(x => item.Region)</td>
+<td>@Html.DisplayFor(x => item.PostalCode)</td>
+<td>@Html.DisplayFor(x => item.Country)</td>
+<td>@Html.DisplayFor(x => item.HomePhone)</td>
+<td>@Html.DisplayFor(x => item.Extension)</td>
+<td>@Html.DisplayFor(x => item.Notes)</td>
+<td>@(item.ReportsToNavigation?.LastName.ToString() ?? "â€”")</td>
+<td>@Html.DisplayFor(x => item.PhotoPath)</td><td class="text-nowrap"><a asp-action="Details" asp-route-EmployeeId="@item.EmployeeId">Detalles</a> Â· <a asp-action="Edit" asp-route-EmployeeId="@item.EmployeeId">Editar</a> Â· <a asp-action="Delete" asp-route-EmployeeId="@item.EmployeeId">Eliminar</a></td></tr>}</tbody></table></div>
+@if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
+<partial name="_Pagination" />

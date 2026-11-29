@@ -1,0 +1,9 @@
+﻿@model NorthwindLab.Models.OrderDetail
+@{ ViewData["Title"] = "Detalles de Detalles de pedidos"; }
+<h1>Detalles de Detalles de pedidos</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.OrderId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.OrderId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.ProductId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ProductId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.UnitPrice)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.UnitPrice)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Quantity)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Quantity)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Discount)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Discount)</dd></dl><a asp-action="Edit" asp-route-OrderId="@Model.OrderId" asp-route-ProductId="@Model.ProductId" class="btn btn-primary">Editar</a>
+<a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>

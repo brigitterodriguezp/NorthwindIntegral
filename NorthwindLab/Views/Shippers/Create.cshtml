@@ -1,0 +1,8 @@
+﻿@model NorthwindLab.Models.Shipper
+@{ ViewData["Title"] = "Crear Transportistas"; }
+<h1>Crear Transportistas</h1>
+<form asp-action="Create" asp-route-ShipperId="@Model.ShipperId" method="post"><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<div class="row"><div class="col-md-6 mb-3"><label class="form-label" asp-for="CompanyName"></label><input class="form-control" asp-for="CompanyName" /><span class="text-danger" asp-validation-for="CompanyName"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="Phone"></label><input class="form-control" asp-for="Phone" /><span class="text-danger" asp-validation-for="Phone"></span></div></div>
+<button class="btn btn-primary" type="submit">Guardar</button> <a asp-action="Index" class="btn btn-outline-secondary">Volver al listado</a></form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

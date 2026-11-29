@@ -1,0 +1,8 @@
+﻿@model NorthwindLab.Models.Region
+@{ ViewData["Title"] = "Editar Regiones"; }
+<h1>Editar Regiones</h1>
+<form asp-action="Edit" asp-route-RegionId="@Model.RegionId" method="post"><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<div class="row"><input type="hidden" asp-for="RegionId" /><p><strong>RegionId</strong>: @Model.RegionId</p>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="RegionDescription"></label><input class="form-control" asp-for="RegionDescription" /><span class="text-danger" asp-validation-for="RegionDescription"></span></div></div>
+<button class="btn btn-primary" type="submit">Guardar</button> <a asp-action="Index" class="btn btn-outline-secondary">Volver al listado</a></form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

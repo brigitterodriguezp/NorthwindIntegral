@@ -1,0 +1,7 @@
+﻿@model NorthwindLab.Models.Shipper
+@{ ViewData["Title"] = "Detalles de Transportistas"; }
+<h1>Detalles de Transportistas</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.ShipperId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ShipperId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.CompanyName)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.CompanyName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Phone)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Phone)</dd></dl><a asp-action="Edit" asp-route-ShipperId="@Model.ShipperId" class="btn btn-primary">Editar</a>
+<a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>

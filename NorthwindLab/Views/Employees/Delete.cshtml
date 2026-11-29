@@ -1,0 +1,21 @@
+﻿@model NorthwindLab.Models.Employee
+@{ ViewData["Title"] = "Eliminar Empleados"; }
+<h1>Eliminar Empleados</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.EmployeeId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.EmployeeId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.LastName)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.LastName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.FirstName)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.FirstName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Title)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Title)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.TitleOfCourtesy)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.TitleOfCourtesy)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.BirthDate)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.BirthDate)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.HireDate)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.HireDate)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Address)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Address)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.City)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.City)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Region)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Region)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.PostalCode)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.PostalCode)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Country)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Country)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.HomePhone)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.HomePhone)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Extension)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Extension)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Notes)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Notes)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.ReportsTo)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ReportsTo)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.PhotoPath)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.PhotoPath)</dd></dl><p>Confirma la eliminaciÃ³n. Las relaciones existentes pueden impedirla.</p><form asp-action="Delete" asp-route-EmployeeId="@Model.EmployeeId" method="post"><button class="btn btn-danger">Confirmar eliminaciÃ³n</button></form>
+<a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>

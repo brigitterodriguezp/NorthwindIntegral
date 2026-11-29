@@ -1,0 +1,7 @@
+﻿@model NorthwindLab.Models.Category
+@{ ViewData["Title"] = "Detalles de CategorÃ­as"; }
+<h1>Detalles de CategorÃ­as</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.CategoryId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.CategoryId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.CategoryName)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.CategoryName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Description)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Description)</dd></dl><a asp-action="Edit" asp-route-CategoryId="@Model.CategoryId" class="btn btn-primary">Editar</a>
+<a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>

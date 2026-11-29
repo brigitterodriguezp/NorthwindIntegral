@@ -1,0 +1,6 @@
+﻿@model NorthwindLab.Models.EmployeeTerritory
+@{ ViewData["Title"] = "Detalles de Empleados y territorios"; }
+<h1>Detalles de Empleados y territorios</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.EmployeeId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.EmployeeId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.TerritoryId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.TerritoryId)</dd></dl><a asp-action="Edit" asp-route-EmployeeId="@Model.EmployeeId" asp-route-TerritoryId="@Model.TerritoryId" class="btn btn-primary">Editar</a>
+<a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>

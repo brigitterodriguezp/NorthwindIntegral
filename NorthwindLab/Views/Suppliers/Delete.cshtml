@@ -1,0 +1,16 @@
+﻿@model NorthwindLab.Models.Supplier
+@{ ViewData["Title"] = "Eliminar Proveedores"; }
+<h1>Eliminar Proveedores</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.SupplierId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.SupplierId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.CompanyName)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.CompanyName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.ContactName)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ContactName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.ContactTitle)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ContactTitle)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Address)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Address)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.City)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.City)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Region)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Region)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.PostalCode)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.PostalCode)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Country)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Country)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Phone)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Phone)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Fax)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Fax)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Homepage)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Homepage)</dd></dl><p>Confirma la eliminaciÃ³n. Las relaciones existentes pueden impedirla.</p><form asp-action="Delete" asp-route-SupplierId="@Model.SupplierId" method="post"><button class="btn btn-danger">Confirmar eliminaciÃ³n</button></form>
+<a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>

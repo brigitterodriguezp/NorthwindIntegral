@@ -1,0 +1,8 @@
+﻿@model NorthwindLab.Models.EmployeeTerritory
+@{ ViewData["Title"] = "Editar Empleados y territorios"; }
+<h1>Editar Empleados y territorios</h1>
+<form asp-action="Edit" asp-route-EmployeeId="@Model.EmployeeId" asp-route-TerritoryId="@Model.TerritoryId" method="post"><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<div class="row"><input type="hidden" asp-for="EmployeeId" /><p><strong>EmployeeId</strong>: @Model.EmployeeId</p>
+<input type="hidden" asp-for="TerritoryId" /><p><strong>TerritoryId</strong>: @Model.TerritoryId</p></div>
+<button class="btn btn-primary" type="submit">Guardar</button> <a asp-action="Index" class="btn btn-outline-secondary">Volver al listado</a></form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

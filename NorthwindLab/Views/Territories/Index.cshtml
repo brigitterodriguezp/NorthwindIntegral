@@ -1,0 +1,11 @@
+﻿@model IEnumerable<NorthwindLab.Models.Territory>
+@{ ViewData["Title"] = "Territorios"; }
+<div class="page-heading"><h1>Territorios</h1><a class="btn btn-primary" asp-action="Create">Crear registro</a></div>
+<div class="table-responsive"><table class="table table-striped"><thead><tr><th>@Html.DisplayNameFor(x => x.TerritoryId)</th>
+<th>@Html.DisplayNameFor(x => x.TerritoryDescription)</th>
+<th>@Html.DisplayNameFor(x => x.RegionId)</th><th>Acciones</th></tr></thead>
+<tbody>@foreach(var item in Model){<tr><td>@Html.DisplayFor(x => item.TerritoryId)</td>
+<td>@Html.DisplayFor(x => item.TerritoryDescription)</td>
+<td>@(item.Region?.RegionDescription.ToString() ?? "â€”")</td><td class="text-nowrap"><a asp-action="Details" asp-route-TerritoryId="@item.TerritoryId">Detalles</a> Â· <a asp-action="Edit" asp-route-TerritoryId="@item.TerritoryId">Editar</a> Â· <a asp-action="Delete" asp-route-TerritoryId="@item.TerritoryId">Eliminar</a></td></tr>}</tbody></table></div>
+@if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
+<partial name="_Pagination" />

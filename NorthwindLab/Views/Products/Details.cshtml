@@ -1,72 +1,14 @@
-@model NorthwindLab.Models.Product
-
-@{
-    ViewData["Title"] = "Detalles";
-}
-
-<h1>Detalles del registro</h1>
-
-<div>
-    <h4>Producto</h4>
-    <hr />
-    <dl class="row">
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.ProductName)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.ProductName)
-        </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.QuantityPerUnit)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.QuantityPerUnit)
-        </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.UnitPrice)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.UnitPrice)
-        </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.UnitsInStock)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.UnitsInStock)
-        </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.UnitsOnOrder)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.UnitsOnOrder)
-        </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.ReorderLevel)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.ReorderLevel)
-        </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.Discontinued)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.Discontinued)
-        </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.Category)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.Category.CategoryId)
-        </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.Supplier)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.Supplier.SupplierId)
-        </dd>
-    </dl>
-</div>
-<div>
-    <a asp-action="Edit" asp-route-id="@Model?.ProductId">Editar</a> |
-    <a asp-action="Index">Volver al listado</a>
-</div>
+﻿@model NorthwindLab.Models.Product
+@{ ViewData["Title"] = "Detalles de Productos"; }
+<h1>Detalles de Productos</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.ProductId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ProductId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.ProductName)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ProductName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.SupplierId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.SupplierId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.CategoryId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.CategoryId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.QuantityPerUnit)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.QuantityPerUnit)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.UnitPrice)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.UnitPrice)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.UnitsInStock)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.UnitsInStock)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.UnitsOnOrder)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.UnitsOnOrder)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.ReorderLevel)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ReorderLevel)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Discontinued)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Discontinued)</dd></dl><a asp-action="Edit" asp-route-ProductId="@Model.ProductId" class="btn btn-primary">Editar</a>
+<a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>

@@ -1,0 +1,8 @@
+﻿@model NorthwindLab.Models.UsState
+@{ ViewData["Title"] = "Detalles de Estados"; }
+<h1>Detalles de Estados</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.StateId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.StateId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.StateName)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.StateName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.StateAbbr)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.StateAbbr)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.StateRegion)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.StateRegion)</dd></dl><a asp-action="Edit" asp-route-StateId="@Model.StateId" class="btn btn-primary">Editar</a>
+<a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>

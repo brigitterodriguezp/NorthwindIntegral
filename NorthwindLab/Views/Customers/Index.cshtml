@@ -1,88 +1,27 @@
-@model IEnumerable<NorthwindLab.Models.Customer>
-
-@{
-    ViewData["Title"] = "Clientes";
-}
-
-<div class="page-heading"><div><h1>Clientes</h1><p>Compañías, contactos y ubicaciones en un solo lugar.</p></div><a class="btn btn-primary" asp-action="Create">Nuevo cliente</a></div>
-
-<div class="stat-strip"><div class="stat-card"><span>Clientes en la región SP</span><strong>@ViewBag.TotalClientesSP</strong></div><div class="stat-card"><span>¿Hay clientes en SP?</span><strong>@(ViewBag.ExistenClientesSP ? "Sí" : "No")</strong></div></div>
-
-<div class="table-responsive" role="region" aria-label="Listado de clientes" tabindex="0"><table class="table">
-    <thead>
-        <tr>
-            <th>
-                @Html.DisplayNameFor(model => model.CompanyName)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.ContactName)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.ContactTitle)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Address)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.City)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Region)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.PostalCode)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Country)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Phone)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Fax)
-            </th>
-            <th>Acciones</th>
-        </tr>
-    </thead>
-    <tbody>
-@foreach (var item in Model) {
-        <tr>
-            <td>
-                @Html.DisplayFor(modelItem => item.CompanyName)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.ContactName)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.ContactTitle)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Address)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.City)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Region)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.PostalCode)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Country)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Phone)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Fax)
-            </td>
-            <td>
-                <a asp-action="Edit" asp-route-id="@item.CustomerId">Editar</a> |
-                <a asp-action="Details" asp-route-id="@item.CustomerId">Detalles</a> |
-                <a asp-action="Delete" asp-route-id="@item.CustomerId">Eliminar</a>
-            </td>
-        </tr>
-}
-    </tbody>
-</table></div>
+﻿@model IEnumerable<NorthwindLab.Models.Customer>
+@{ ViewData["Title"] = "Clientes"; }
+<div class="page-heading"><h1>Clientes</h1><a class="btn btn-primary" asp-action="Create">Crear registro</a></div>
+<div class="table-responsive"><table class="table table-striped"><thead><tr><th>@Html.DisplayNameFor(x => x.CustomerId)</th>
+<th>@Html.DisplayNameFor(x => x.CompanyName)</th>
+<th>@Html.DisplayNameFor(x => x.ContactName)</th>
+<th>@Html.DisplayNameFor(x => x.ContactTitle)</th>
+<th>@Html.DisplayNameFor(x => x.Address)</th>
+<th>@Html.DisplayNameFor(x => x.City)</th>
+<th>@Html.DisplayNameFor(x => x.Region)</th>
+<th>@Html.DisplayNameFor(x => x.PostalCode)</th>
+<th>@Html.DisplayNameFor(x => x.Country)</th>
+<th>@Html.DisplayNameFor(x => x.Phone)</th>
+<th>@Html.DisplayNameFor(x => x.Fax)</th><th>Acciones</th></tr></thead>
+<tbody>@foreach(var item in Model){<tr><td>@Html.DisplayFor(x => item.CustomerId)</td>
+<td>@Html.DisplayFor(x => item.CompanyName)</td>
+<td>@Html.DisplayFor(x => item.ContactName)</td>
+<td>@Html.DisplayFor(x => item.ContactTitle)</td>
+<td>@Html.DisplayFor(x => item.Address)</td>
+<td>@Html.DisplayFor(x => item.City)</td>
+<td>@Html.DisplayFor(x => item.Region)</td>
+<td>@Html.DisplayFor(x => item.PostalCode)</td>
+<td>@Html.DisplayFor(x => item.Country)</td>
+<td>@Html.DisplayFor(x => item.Phone)</td>
+<td>@Html.DisplayFor(x => item.Fax)</td><td class="text-nowrap"><a asp-action="Details" asp-route-CustomerId="@item.CustomerId">Detalles</a> Â· <a asp-action="Edit" asp-route-CustomerId="@item.CustomerId">Editar</a> Â· <a asp-action="Delete" asp-route-CustomerId="@item.CustomerId">Eliminar</a></td></tr>}</tbody></table></div>
+@if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
+<partial name="_Pagination" />

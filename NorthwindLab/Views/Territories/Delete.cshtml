@@ -1,0 +1,7 @@
+﻿@model NorthwindLab.Models.Territory
+@{ ViewData["Title"] = "Eliminar Territorios"; }
+<h1>Eliminar Territorios</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.TerritoryId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.TerritoryId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.TerritoryDescription)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.TerritoryDescription)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.RegionId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.RegionId)</dd></dl><p>Confirma la eliminaciÃ³n. Las relaciones existentes pueden impedirla.</p><form asp-action="Delete" asp-route-TerritoryId="@Model.TerritoryId" method="post"><button class="btn btn-danger">Confirmar eliminaciÃ³n</button></form>
+<a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>

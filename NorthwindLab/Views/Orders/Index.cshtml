@@ -1,0 +1,33 @@
+﻿@model IEnumerable<NorthwindLab.Models.Order>
+@{ ViewData["Title"] = "Pedidos"; }
+<div class="page-heading"><h1>Pedidos</h1><a class="btn btn-primary" asp-action="Create">Crear registro</a></div>
+<div class="table-responsive"><table class="table table-striped"><thead><tr><th>@Html.DisplayNameFor(x => x.OrderId)</th>
+<th>@Html.DisplayNameFor(x => x.CustomerId)</th>
+<th>@Html.DisplayNameFor(x => x.EmployeeId)</th>
+<th>@Html.DisplayNameFor(x => x.OrderDate)</th>
+<th>@Html.DisplayNameFor(x => x.RequiredDate)</th>
+<th>@Html.DisplayNameFor(x => x.ShippedDate)</th>
+<th>@Html.DisplayNameFor(x => x.ShipVia)</th>
+<th>@Html.DisplayNameFor(x => x.Freight)</th>
+<th>@Html.DisplayNameFor(x => x.ShipName)</th>
+<th>@Html.DisplayNameFor(x => x.ShipAddress)</th>
+<th>@Html.DisplayNameFor(x => x.ShipCity)</th>
+<th>@Html.DisplayNameFor(x => x.ShipRegion)</th>
+<th>@Html.DisplayNameFor(x => x.ShipPostalCode)</th>
+<th>@Html.DisplayNameFor(x => x.ShipCountry)</th><th>Acciones</th></tr></thead>
+<tbody>@foreach(var item in Model){<tr><td>@Html.DisplayFor(x => item.OrderId)</td>
+<td>@(item.Customer?.CompanyName.ToString() ?? "â€”")</td>
+<td>@(item.Employee?.LastName.ToString() ?? "â€”")</td>
+<td>@Html.DisplayFor(x => item.OrderDate)</td>
+<td>@Html.DisplayFor(x => item.RequiredDate)</td>
+<td>@Html.DisplayFor(x => item.ShippedDate)</td>
+<td>@(item.ShipViaNavigation?.CompanyName.ToString() ?? "â€”")</td>
+<td>@Html.DisplayFor(x => item.Freight)</td>
+<td>@Html.DisplayFor(x => item.ShipName)</td>
+<td>@Html.DisplayFor(x => item.ShipAddress)</td>
+<td>@Html.DisplayFor(x => item.ShipCity)</td>
+<td>@Html.DisplayFor(x => item.ShipRegion)</td>
+<td>@Html.DisplayFor(x => item.ShipPostalCode)</td>
+<td>@Html.DisplayFor(x => item.ShipCountry)</td><td class="text-nowrap"><a asp-action="Details" asp-route-OrderId="@item.OrderId">Detalles</a> Â· <a asp-action="Edit" asp-route-OrderId="@item.OrderId">Editar</a> Â· <a asp-action="Delete" asp-route-OrderId="@item.OrderId">Eliminar</a></td></tr>}</tbody></table></div>
+@if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
+<partial name="_Pagination" />

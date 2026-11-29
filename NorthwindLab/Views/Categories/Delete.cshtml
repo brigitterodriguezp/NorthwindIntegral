@@ -1,0 +1,7 @@
+﻿@model NorthwindLab.Models.Category
+@{ ViewData["Title"] = "Eliminar CategorÃ­as"; }
+<h1>Eliminar CategorÃ­as</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.CategoryId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.CategoryId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.CategoryName)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.CategoryName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Description)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Description)</dd></dl><p>Confirma la eliminaciÃ³n. Las relaciones existentes pueden impedirla.</p><form asp-action="Delete" asp-route-CategoryId="@Model.CategoryId" method="post"><button class="btn btn-danger">Confirmar eliminaciÃ³n</button></form>
+<a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>

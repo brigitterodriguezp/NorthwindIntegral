@@ -1,0 +1,7 @@
+﻿@model NorthwindLab.Models.Shipper
+@{ ViewData["Title"] = "Eliminar Transportistas"; }
+<h1>Eliminar Transportistas</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.ShipperId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ShipperId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.CompanyName)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.CompanyName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Phone)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Phone)</dd></dl><p>Confirma la eliminaciÃ³n. Las relaciones existentes pueden impedirla.</p><form asp-action="Delete" asp-route-ShipperId="@Model.ShipperId" method="post"><button class="btn btn-danger">Confirmar eliminaciÃ³n</button></form>
+<a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>

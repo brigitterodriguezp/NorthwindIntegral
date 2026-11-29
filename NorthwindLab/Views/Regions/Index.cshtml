@@ -1,0 +1,9 @@
+﻿@model IEnumerable<NorthwindLab.Models.Region>
+@{ ViewData["Title"] = "Regiones"; }
+<div class="page-heading"><h1>Regiones</h1><a class="btn btn-primary" asp-action="Create">Crear registro</a></div>
+<div class="table-responsive"><table class="table table-striped"><thead><tr><th>@Html.DisplayNameFor(x => x.RegionId)</th>
+<th>@Html.DisplayNameFor(x => x.RegionDescription)</th><th>Acciones</th></tr></thead>
+<tbody>@foreach(var item in Model){<tr><td>@Html.DisplayFor(x => item.RegionId)</td>
+<td>@Html.DisplayFor(x => item.RegionDescription)</td><td class="text-nowrap"><a asp-action="Details" asp-route-RegionId="@item.RegionId">Detalles</a> Â· <a asp-action="Edit" asp-route-RegionId="@item.RegionId">Editar</a> Â· <a asp-action="Delete" asp-route-RegionId="@item.RegionId">Eliminar</a></td></tr>}</tbody></table></div>
+@if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
+<partial name="_Pagination" />

@@ -1,0 +1,9 @@
+﻿@model NorthwindLab.Models.UsState
+@{ ViewData["Title"] = "Crear Estados"; }
+<h1>Crear Estados</h1>
+<form asp-action="Create" asp-route-StateId="@Model.StateId" method="post"><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<div class="row"><div class="col-md-6 mb-3"><label class="form-label" asp-for="StateName"></label><input class="form-control" asp-for="StateName" /><span class="text-danger" asp-validation-for="StateName"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="StateAbbr"></label><input class="form-control" asp-for="StateAbbr" /><span class="text-danger" asp-validation-for="StateAbbr"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="StateRegion"></label><input class="form-control" asp-for="StateRegion" /><span class="text-danger" asp-validation-for="StateRegion"></span></div></div>
+<button class="btn btn-primary" type="submit">Guardar</button> <a asp-action="Index" class="btn btn-outline-secondary">Volver al listado</a></form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

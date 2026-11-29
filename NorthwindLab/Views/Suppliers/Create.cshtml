@@ -1,0 +1,17 @@
+﻿@model NorthwindLab.Models.Supplier
+@{ ViewData["Title"] = "Crear Proveedores"; }
+<h1>Crear Proveedores</h1>
+<form asp-action="Create" asp-route-SupplierId="@Model.SupplierId" method="post"><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<div class="row"><div class="col-md-6 mb-3"><label class="form-label" asp-for="CompanyName"></label><input class="form-control" asp-for="CompanyName" /><span class="text-danger" asp-validation-for="CompanyName"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="ContactName"></label><input class="form-control" asp-for="ContactName" /><span class="text-danger" asp-validation-for="ContactName"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="ContactTitle"></label><input class="form-control" asp-for="ContactTitle" /><span class="text-danger" asp-validation-for="ContactTitle"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="Address"></label><input class="form-control" asp-for="Address" /><span class="text-danger" asp-validation-for="Address"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="City"></label><input class="form-control" asp-for="City" /><span class="text-danger" asp-validation-for="City"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="Region"></label><input class="form-control" asp-for="Region" /><span class="text-danger" asp-validation-for="Region"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="PostalCode"></label><input class="form-control" asp-for="PostalCode" /><span class="text-danger" asp-validation-for="PostalCode"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="Country"></label><input class="form-control" asp-for="Country" /><span class="text-danger" asp-validation-for="Country"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="Phone"></label><input class="form-control" asp-for="Phone" /><span class="text-danger" asp-validation-for="Phone"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="Fax"></label><input class="form-control" asp-for="Fax" /><span class="text-danger" asp-validation-for="Fax"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="Homepage"></label><input class="form-control" asp-for="Homepage" /><span class="text-danger" asp-validation-for="Homepage"></span></div></div>
+<button class="btn btn-primary" type="submit">Guardar</button> <a asp-action="Index" class="btn btn-outline-secondary">Volver al listado</a></form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

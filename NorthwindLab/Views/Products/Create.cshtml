@@ -1,71 +1,15 @@
-@model NorthwindLab.Models.Product
-
-@{
-    ViewData["Title"] = "Crear";
-}
-
-<h1>Crear registro</h1>
-
-<h4>Producto</h4>
-<hr />
-<div class="row">
-    <div class="col-md-4">
-        <form asp-action="Create">
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-            <div class="form-group">
-                <label asp-for="ProductName" class="control-label"></label>
-                <input asp-for="ProductName" class="form-control" />
-                <span asp-validation-for="ProductName" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="SupplierId" class="control-label"></label>
-                <select asp-for="SupplierId" class ="form-control" asp-items="ViewBag.SupplierId"></select>
-            </div>
-            <div class="form-group">
-                <label asp-for="CategoryId" class="control-label"></label>
-                <select asp-for="CategoryId" class ="form-control" asp-items="ViewBag.CategoryId"></select>
-            </div>
-            <div class="form-group">
-                <label asp-for="QuantityPerUnit" class="control-label"></label>
-                <input asp-for="QuantityPerUnit" class="form-control" />
-                <span asp-validation-for="QuantityPerUnit" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="UnitPrice" class="control-label"></label>
-                <input asp-for="UnitPrice" class="form-control" />
-                <span asp-validation-for="UnitPrice" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="UnitsInStock" class="control-label"></label>
-                <input asp-for="UnitsInStock" class="form-control" />
-                <span asp-validation-for="UnitsInStock" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="UnitsOnOrder" class="control-label"></label>
-                <input asp-for="UnitsOnOrder" class="form-control" />
-                <span asp-validation-for="UnitsOnOrder" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="ReorderLevel" class="control-label"></label>
-                <input asp-for="ReorderLevel" class="form-control" />
-                <span asp-validation-for="ReorderLevel" class="text-danger"></span>
-            </div>
-            <div class="form-group form-check">
-                <label class="form-check-label">
-                    <input class="form-check-input" asp-for="Discontinued" /> @Html.DisplayNameFor(model => model.Discontinued)
-                </label>
-            </div>
-            <div class="form-group">
-                <input type="submit" value="Crear" class="btn btn-primary" />
-            </div>
-        </form>
-    </div>
-</div>
-
-<div>
-    <a asp-action="Index">Volver al listado</a>
-</div>
-
-@section Scripts {
-    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
-}
+﻿@model NorthwindLab.Models.Product
+@{ ViewData["Title"] = "Crear Productos"; }
+<h1>Crear Productos</h1>
+<form asp-action="Create" asp-route-ProductId="@Model.ProductId" method="post"><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<div class="row"><div class="col-md-6 mb-3"><label class="form-label" asp-for="ProductName"></label><input class="form-control" asp-for="ProductName" /><span class="text-danger" asp-validation-for="ProductName"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="SupplierId"></label><select class="form-select" asp-for="SupplierId" asp-items="ViewBag.SupplierId"><option value="">Seleccionar</option></select><span class="text-danger" asp-validation-for="SupplierId"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="CategoryId"></label><select class="form-select" asp-for="CategoryId" asp-items="ViewBag.CategoryId"><option value="">Seleccionar</option></select><span class="text-danger" asp-validation-for="CategoryId"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="QuantityPerUnit"></label><input class="form-control" asp-for="QuantityPerUnit" /><span class="text-danger" asp-validation-for="QuantityPerUnit"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="UnitPrice"></label><input type="number" step="0.001" class="form-control" asp-for="UnitPrice" /><span class="text-danger" asp-validation-for="UnitPrice"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="UnitsInStock"></label><input class="form-control" asp-for="UnitsInStock" /><span class="text-danger" asp-validation-for="UnitsInStock"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="UnitsOnOrder"></label><input class="form-control" asp-for="UnitsOnOrder" /><span class="text-danger" asp-validation-for="UnitsOnOrder"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="ReorderLevel"></label><input class="form-control" asp-for="ReorderLevel" /><span class="text-danger" asp-validation-for="ReorderLevel"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="Discontinued"></label><input class="form-check-input" asp-for="Discontinued" /><span class="text-danger" asp-validation-for="Discontinued"></span></div></div>
+<button class="btn btn-primary" type="submit">Guardar</button> <a asp-action="Index" class="btn btn-outline-secondary">Volver al listado</a></form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

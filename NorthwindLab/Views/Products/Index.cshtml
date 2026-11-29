@@ -1,69 +1,25 @@
 ﻿@model IEnumerable<NorthwindLab.Models.Product>
-
-@{
-    ViewData["Title"] = "Productos";
-}
-
-<div class="page-heading">
-    <div>
-        <h1>Productos</h1>
-        <p>Consulta el catálogo, los precios y las existencias.</p>
-    </div>
-    <a class="btn btn-primary" asp-action="Create">Nuevo producto</a>
-</div>
-<p class="text-muted">Resultados encontrados: <strong>@Model.Count()</strong></p>
-<div class="table-responsive" role="region" aria-label="Listado de productos" tabindex="0">
-    <table class="table products-table">
-        <thead>
-            <tr>
-                <th scope="col">Producto</th>
-                <th scope="col">Presentación</th>
-                <th scope="col">Precio unitario</th>
-                <th scope="col">En stock</th>
-                <th scope="col">En pedido</th>
-                <th scope="col">Nivel de reposición</th>
-                <th scope="col">Descontinuado</th>
-                <th scope="col">Categoría</th>
-                <th scope="col">Proveedor</th>
-                <th scope="col">Acciones</th>
-            </tr>
-        </thead>
-        <tbody>
-            @foreach (var item in Model)
-            {
-                <tr>
-                    <td>@item.ProductName</td>
-                    <td>@(item.QuantityPerUnit ?? "Sin especificar")</td>
-                    <td>@(item.UnitPrice?.ToString("N2") ?? "Sin precio")</td>
-                    <td>@(item.UnitsInStock?.ToString() ?? "Sin dato")</td>
-                    <td>@(item.UnitsOnOrder?.ToString() ?? "Sin dato")</td>
-                    <td>@(item.ReorderLevel?.ToString() ?? "Sin dato")</td>
-                    <td>@(item.Discontinued ? "Sí" : "No")</td>
-                    <td>
-                        @(item.Category?.CategoryName ?? "Sin categoría")
-                        @if (!string.IsNullOrWhiteSpace(item.Category?.Description))
-                        {
-                            <small class="category-description">@item.Category.Description</small>
-                        }
-                    </td>
-                    <td>@(item.Supplier?.CompanyName ?? "Sin proveedor")</td>
-                    <td>
-                        <div class="product-actions">
-                            <a asp-action="Edit" asp-route-id="@item.ProductId">Editar</a>
-                            <a asp-action="Details" asp-route-id="@item.ProductId">Detalles</a>
-                            <a asp-action="Delete" asp-route-id="@item.ProductId">Eliminar</a>
-                        </div>
-                    </td>
-                </tr>
-            }
-            @if (!Model.Any())
-            {
-                <tr>
-                    <td colspan="10" class="text-center py-4">
-                        No se encontraron productos que cumplan los filtros de la consulta.
-                    </td>
-                </tr>
-            }
-        </tbody>
-    </table>
-</div>
+@{ ViewData["Title"] = "Productos"; }
+<div class="page-heading"><h1>Productos</h1><a class="btn btn-primary" asp-action="Create">Crear registro</a></div>
+<div class="table-responsive"><table class="table table-striped"><thead><tr><th>@Html.DisplayNameFor(x => x.ProductId)</th>
+<th>@Html.DisplayNameFor(x => x.ProductName)</th>
+<th>@Html.DisplayNameFor(x => x.SupplierId)</th>
+<th>@Html.DisplayNameFor(x => x.CategoryId)</th>
+<th>@Html.DisplayNameFor(x => x.QuantityPerUnit)</th>
+<th>@Html.DisplayNameFor(x => x.UnitPrice)</th>
+<th>@Html.DisplayNameFor(x => x.UnitsInStock)</th>
+<th>@Html.DisplayNameFor(x => x.UnitsOnOrder)</th>
+<th>@Html.DisplayNameFor(x => x.ReorderLevel)</th>
+<th>@Html.DisplayNameFor(x => x.Discontinued)</th><th>Acciones</th></tr></thead>
+<tbody>@foreach(var item in Model){<tr><td>@Html.DisplayFor(x => item.ProductId)</td>
+<td>@Html.DisplayFor(x => item.ProductName)</td>
+<td>@(item.Supplier?.CompanyName.ToString() ?? "â€”")</td>
+<td>@(item.Category?.CategoryName.ToString() ?? "â€”")</td>
+<td>@Html.DisplayFor(x => item.QuantityPerUnit)</td>
+<td>@Html.DisplayFor(x => item.UnitPrice)</td>
+<td>@Html.DisplayFor(x => item.UnitsInStock)</td>
+<td>@Html.DisplayFor(x => item.UnitsOnOrder)</td>
+<td>@Html.DisplayFor(x => item.ReorderLevel)</td>
+<td>@Html.DisplayFor(x => item.Discontinued)</td><td class="text-nowrap"><a asp-action="Details" asp-route-ProductId="@item.ProductId">Detalles</a> Â· <a asp-action="Edit" asp-route-ProductId="@item.ProductId">Editar</a> Â· <a asp-action="Delete" asp-route-ProductId="@item.ProductId">Eliminar</a></td></tr>}</tbody></table></div>
+@if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
+<partial name="_Pagination" />

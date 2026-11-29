@@ -1,0 +1,9 @@
+﻿@model IEnumerable<NorthwindLab.Models.EmployeeTerritory>
+@{ ViewData["Title"] = "Empleados y territorios"; }
+<div class="page-heading"><h1>Empleados y territorios</h1><a class="btn btn-primary" asp-action="Create">Crear registro</a></div>
+<div class="table-responsive"><table class="table table-striped"><thead><tr><th>@Html.DisplayNameFor(x => x.EmployeeId)</th>
+<th>@Html.DisplayNameFor(x => x.TerritoryId)</th><th>Acciones</th></tr></thead>
+<tbody>@foreach(var item in Model){<tr><td>@(item.Employee?.LastName.ToString() ?? "â€”")</td>
+<td>@(item.Territory?.TerritoryDescription.ToString() ?? "â€”")</td><td class="text-nowrap"><a asp-action="Details" asp-route-EmployeeId="@item.EmployeeId" asp-route-TerritoryId="@item.TerritoryId">Detalles</a> Â· <a asp-action="Edit" asp-route-EmployeeId="@item.EmployeeId" asp-route-TerritoryId="@item.TerritoryId">Editar</a> Â· <a asp-action="Delete" asp-route-EmployeeId="@item.EmployeeId" asp-route-TerritoryId="@item.TerritoryId">Eliminar</a></td></tr>}</tbody></table></div>
+@if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
+<partial name="_Pagination" />

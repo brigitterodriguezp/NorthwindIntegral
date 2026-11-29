@@ -1,0 +1,19 @@
+﻿@model NorthwindLab.Models.Order
+@{ ViewData["Title"] = "Crear Pedidos"; }
+<h1>Crear Pedidos</h1>
+<form asp-action="Create" asp-route-OrderId="@Model.OrderId" method="post"><div asp-validation-summary="All" class="text-danger" role="alert"></div>
+<div class="row"><div class="col-md-6 mb-3"><label class="form-label" asp-for="CustomerId"></label><select class="form-select" asp-for="CustomerId" asp-items="ViewBag.CustomerId"><option value="">Seleccionar</option></select><span class="text-danger" asp-validation-for="CustomerId"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="EmployeeId"></label><select class="form-select" asp-for="EmployeeId" asp-items="ViewBag.EmployeeId"><option value="">Seleccionar</option></select><span class="text-danger" asp-validation-for="EmployeeId"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="OrderDate"></label><input type="date" class="form-control" asp-for="OrderDate" /><span class="text-danger" asp-validation-for="OrderDate"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="RequiredDate"></label><input type="date" class="form-control" asp-for="RequiredDate" /><span class="text-danger" asp-validation-for="RequiredDate"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="ShippedDate"></label><input type="date" class="form-control" asp-for="ShippedDate" /><span class="text-danger" asp-validation-for="ShippedDate"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="ShipVia"></label><select class="form-select" asp-for="ShipVia" asp-items="ViewBag.ShipVia"><option value="">Seleccionar</option></select><span class="text-danger" asp-validation-for="ShipVia"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="Freight"></label><input type="number" step="0.001" class="form-control" asp-for="Freight" /><span class="text-danger" asp-validation-for="Freight"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="ShipName"></label><input class="form-control" asp-for="ShipName" /><span class="text-danger" asp-validation-for="ShipName"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="ShipAddress"></label><input class="form-control" asp-for="ShipAddress" /><span class="text-danger" asp-validation-for="ShipAddress"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="ShipCity"></label><input class="form-control" asp-for="ShipCity" /><span class="text-danger" asp-validation-for="ShipCity"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="ShipRegion"></label><input class="form-control" asp-for="ShipRegion" /><span class="text-danger" asp-validation-for="ShipRegion"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="ShipPostalCode"></label><input class="form-control" asp-for="ShipPostalCode" /><span class="text-danger" asp-validation-for="ShipPostalCode"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="ShipCountry"></label><input class="form-control" asp-for="ShipCountry" /><span class="text-danger" asp-validation-for="ShipCountry"></span></div></div>
+<button class="btn btn-primary" type="submit">Guardar</button> <a asp-action="Index" class="btn btn-outline-secondary">Volver al listado</a></form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

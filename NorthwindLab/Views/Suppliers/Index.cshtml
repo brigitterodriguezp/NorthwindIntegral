@@ -1,0 +1,29 @@
+﻿@model IEnumerable<NorthwindLab.Models.Supplier>
+@{ ViewData["Title"] = "Proveedores"; }
+<div class="page-heading"><h1>Proveedores</h1><a class="btn btn-primary" asp-action="Create">Crear registro</a></div>
+<div class="table-responsive"><table class="table table-striped"><thead><tr><th>@Html.DisplayNameFor(x => x.SupplierId)</th>
+<th>@Html.DisplayNameFor(x => x.CompanyName)</th>
+<th>@Html.DisplayNameFor(x => x.ContactName)</th>
+<th>@Html.DisplayNameFor(x => x.ContactTitle)</th>
+<th>@Html.DisplayNameFor(x => x.Address)</th>
+<th>@Html.DisplayNameFor(x => x.City)</th>
+<th>@Html.DisplayNameFor(x => x.Region)</th>
+<th>@Html.DisplayNameFor(x => x.PostalCode)</th>
+<th>@Html.DisplayNameFor(x => x.Country)</th>
+<th>@Html.DisplayNameFor(x => x.Phone)</th>
+<th>@Html.DisplayNameFor(x => x.Fax)</th>
+<th>@Html.DisplayNameFor(x => x.Homepage)</th><th>Acciones</th></tr></thead>
+<tbody>@foreach(var item in Model){<tr><td>@Html.DisplayFor(x => item.SupplierId)</td>
+<td>@Html.DisplayFor(x => item.CompanyName)</td>
+<td>@Html.DisplayFor(x => item.ContactName)</td>
+<td>@Html.DisplayFor(x => item.ContactTitle)</td>
+<td>@Html.DisplayFor(x => item.Address)</td>
+<td>@Html.DisplayFor(x => item.City)</td>
+<td>@Html.DisplayFor(x => item.Region)</td>
+<td>@Html.DisplayFor(x => item.PostalCode)</td>
+<td>@Html.DisplayFor(x => item.Country)</td>
+<td>@Html.DisplayFor(x => item.Phone)</td>
+<td>@Html.DisplayFor(x => item.Fax)</td>
+<td>@Html.DisplayFor(x => item.Homepage)</td><td class="text-nowrap"><a asp-action="Details" asp-route-SupplierId="@item.SupplierId">Detalles</a> Â· <a asp-action="Edit" asp-route-SupplierId="@item.SupplierId">Editar</a> Â· <a asp-action="Delete" asp-route-SupplierId="@item.SupplierId">Eliminar</a></td></tr>}</tbody></table></div>
+@if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
+<partial name="_Pagination" />

@@ -1,0 +1,62 @@
+﻿[
+    {
+        "Title":  "CategorÃ­as",
+        "Controller":  "Categories",
+        "Entity":  "Category"
+    },
+    {
+        "Title":  "Clientes",
+        "Controller":  "Customers",
+        "Entity":  "Customer"
+    },
+    {
+        "Title":  "Empleados",
+        "Controller":  "Employees",
+        "Entity":  "Employee"
+    },
+    {
+        "Title":  "Pedidos",
+        "Controller":  "Orders",
+        "Entity":  "Order"
+    },
+    {
+        "Title":  "Productos",
+        "Controller":  "Products",
+        "Entity":  "Product"
+    },
+    {
+        "Title":  "Regiones",
+        "Controller":  "Regions",
+        "Entity":  "Region"
+    },
+    {
+        "Title":  "Transportistas",
+        "Controller":  "Shippers",
+        "Entity":  "Shipper"
+    },
+    {
+        "Title":  "Proveedores",
+        "Controller":  "Suppliers",
+        "Entity":  "Supplier"
+    },
+    {
+        "Title":  "Territorios",
+        "Controller":  "Territories",
+        "Entity":  "Territory"
+    },
+    {
+        "Title":  "Estados",
+        "Controller":  "UsStates",
+        "Entity":  "UsState"
+    },
+    {
+        "Title":  "Detalles de pedidos",
+        "Controller":  "OrderDetails",
+        "Entity":  "OrderDetail"
+    },
+    {
+        "Title":  "Empleados y territorios",
+        "Controller":  "EmployeeTerritories",
+        "Entity":  "EmployeeTerritory"
+    }
+]
