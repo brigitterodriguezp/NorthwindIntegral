@@ -1,0 +1,12 @@
+# Archivos generados por .NET
+**/bin/
+**/obj/
+
+# Configuracion local de IDE
+.vs/
+*.user
+*.suo
+
+**/appsettings.Local.json
+output/
+tmp/
