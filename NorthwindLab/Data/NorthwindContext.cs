@@ -12,6 +12,8 @@ public partial class NorthwindContext : DbContext
     {
     }
 
+    public virtual DbSet<EmployeeTerritory> EmployeeTerritories { get; set; }
+
     public virtual DbSet<Category> Categories { get; set; }
 
     public virtual DbSet<Customer> Customers { get; set; }
@@ -145,13 +147,13 @@ public partial class NorthwindContext : DbContext
                 .HasConstraintName("fk_employees_employees");
 
             entity.HasMany(d => d.Territories).WithMany(p => p.Employees)
-                .UsingEntity<Dictionary<string, object>>(
+                .UsingEntity<EmployeeTerritory>(
                     "EmployeeTerritory",
-                    r => r.HasOne<Territory>().WithMany()
+                    r => r.HasOne(x => x.Territory).WithMany()
                         .HasForeignKey("TerritoryId")
                         .OnDelete(DeleteBehavior.ClientSetNull)
                         .HasConstraintName("fk_employee_territories_territories"),
-                    l => l.HasOne<Employee>().WithMany()
+                    l => l.HasOne(x => x.Employee).WithMany()
                         .HasForeignKey("EmployeeId")
                         .OnDelete(DeleteBehavior.ClientSetNull)
                         .HasConstraintName("fk_employee_territories_employees"),
@@ -160,8 +162,8 @@ public partial class NorthwindContext : DbContext
                         j.HasKey("EmployeeId", "TerritoryId").HasName("pk_employee_territories");
                         j.ToTable("employee_territories");
                         j.HasIndex(new[] { "TerritoryId" }, "ix_employee_territories_territory_id");
-                        j.IndexerProperty<short>("EmployeeId").HasColumnName("employee_id");
-                        j.IndexerProperty<string>("TerritoryId")
+                        j.Property(x => x.EmployeeId).HasColumnName("employee_id");
+                        j.Property(x => x.TerritoryId)
                             .HasMaxLength(20)
                             .HasColumnName("territory_id");
                     });
@@ -400,3 +402,4 @@ public partial class NorthwindContext : DbContext
 
     partial void OnModelCreatingPartial(ModelBuilder modelBuilder);
 }
+
