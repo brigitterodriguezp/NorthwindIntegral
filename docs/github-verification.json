@@ -1,0 +1,32 @@
+﻿{
+    "url":  "https://github.com/brigitterodriguezp/NorthwindIntegral",
+    "isPrivate":  false,
+    "anonymousAccess":  true,
+    "commits":  [
+                    {
+                        "sha":  "ca27917e5bb4ee47b2234d07412b3debd73f2327",
+                        "message":  "Verifica CRUD completo y corrige relaciones cultura y presentacion",
+                        "url":  "https://github.com/brigitterodriguezp/NorthwindIntegral/commit/ca27917e5bb4ee47b2234d07412b3debd73f2327"
+                    },
+                    {
+                        "sha":  "5a0cb99d0ca57c3ccad4b40eeca027adfea9e991",
+                        "message":  "Agrega panel de doce indicadores y navegacion integral Bootstrap",
+                        "url":  "https://github.com/brigitterodriguezp/NorthwindIntegral/commit/5a0cb99d0ca57c3ccad4b40eeca027adfea9e991"
+                    },
+                    {
+                        "sha":  "8f5b3f63d431b2a4b447ab30e3925e8cf9afd144",
+                        "message":  "Completa doce modulos CRUD con claves compuestas y validaciones",
+                        "url":  "https://github.com/brigitterodriguezp/NorthwindIntegral/commit/8f5b3f63d431b2a4b447ab30e3925e8cf9afd144"
+                    },
+                    {
+                        "sha":  "6e74283e632fba4b5b7e48678fe4f8907af46e6e",
+                        "message":  "Documenta las 12 tablas y expone la relacion empleado territorio",
+                        "url":  "https://github.com/brigitterodriguezp/NorthwindIntegral/commit/6e74283e632fba4b5b7e48678fe4f8907af46e6e"
+                    },
+                    {
+                        "sha":  "cc6bde9296f0718a0a2e04ab17c68c6849eb7e3e",
+                        "message":  "Configura Northwind en .NET 10 y separa conexion local",
+                        "url":  "https://github.com/brigitterodriguezp/NorthwindIntegral/commit/cc6bde9296f0718a0a2e04ab17c68c6849eb7e3e"
+                    }
+                ]
+}

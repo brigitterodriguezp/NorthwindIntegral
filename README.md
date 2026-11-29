@@ -121,3 +121,5 @@ La compilaci√≥n informa dos advertencias NU1901 de gravedad baja en dependencias
 - [Ingenier√≠a inversa en EF Core](https://learn.microsoft.com/en-us/ef/core/managing-schemas/scaffolding/)
 - [Paginaci√≥n en EF Core](https://learn.microsoft.com/en-us/ef/core/querying/pagination)
 - [Generador ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/tools/dotnet-aspnet-codegenerator?view=aspnetcore-10.0)
+
+Para completar la portada puedes editar docs/Informe_Northwind.html en un editor de texto y abrirlo en el navegador. Al imprimir, usa A4, escala 100 %, sin m·rgenes adicionales ni encabezados del navegador y con gr·ficos de fondo. El archivo scripts/build-report.cjs reproduce el informe inicial usando Node.js, Playwright y Microsoft Edge; no lo ejecutes despuÈs de editar manualmente el HTML sin trasladar tambiÈn los cambios al script.

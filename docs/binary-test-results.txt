@@ -1,0 +1,2 @@
+﻿Categories: crear, mostrar y conservar bytes al editar: OK
+Employees: crear, mostrar y conservar bytes al editar: OK
