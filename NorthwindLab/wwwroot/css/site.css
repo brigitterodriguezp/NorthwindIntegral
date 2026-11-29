@@ -67,3 +67,5 @@ dl.row dt{background:#f5f8fc;color:var(--muted)}dl.row dt.col-sm-2{width:30%}dl.
 .products-table td{min-width:80px}
 .products-table td:first-child{min-width:150px}
 .products-table th{white-space:normal}
+
+.module-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.module-card p{margin:4px 0 16px}.module-card h2{font-size:1.2rem}@media(max-width:1000px){.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.module-grid{grid-template-columns:1fr}}

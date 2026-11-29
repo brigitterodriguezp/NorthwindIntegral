@@ -1,23 +1,13 @@
-﻿@{
-    ViewData["Title"] = "Inicio";
-}
-<section class="welcome">
-    <div class="welcome-copy">
-        <span class="eyebrow">TU PANEL NORTHWIND</span>
-        <h1>Todo en orden.<br /><span>Todo a tu alcance.</span></h1>
-        <p>Consulta tus clientes y explora el catálogo de productos desde un solo lugar.</p>
-        <a class="btn btn-light" asp-controller="Products" asp-action="Index">Explorar productos</a>
-    </div>
-    <div class="welcome-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-tile">N<span>NORTHWIND</span></div></div>
-</section>
-<div class="section-heading"><h2>Tu espacio de gestión</h2><p>Elige una sección para comenzar.</p></div>
-<div class="module-grid">
-    <a class="module-card" asp-controller="Customers" asp-action="Index">
-        <span class="module-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 4v3"/></svg></span>
-        <h3>Clientes</h3><p>Información de contacto, compañías y ubicaciones de tus clientes.</p><span class="module-link">Ver clientes</span>
-    </a>
-    <a class="module-card" asp-controller="Products" asp-action="Index">
-        <span class="module-icon teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m12 3 9 5v9l-9 5-9-5V8l9-5Zm0 9v10M3 8l9 4 9-4M7 5.8l10 4.5v4"/></svg></span>
-        <h3>Productos</h3><p>Explora precios, existencias, categorías y proveedores del catálogo.</p><span class="module-link">Ver catálogo</span>
-    </a>
-</div>
+﻿@{ ViewData["Title"] = "Panel general"; }
+<div class="page-heading"><div><p class="text-primary fw-bold">NORTHWIND · ADMINISTRACIÓN</p><h1>Una vista completa de tu operación</h1><p>Catálogo, ventas, equipo y distribución. Explora los doce módulos de Northwind.</p></div></div><div class="module-grid"><a class="module-card" asp-controller="Categories" asp-action="Index"><h2>CategorÃ­as</h2><strong class="display-6">@ViewBag.TotalCategories</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
+<a class="module-card" asp-controller="Customers" asp-action="Index"><h2>Clientes</h2><strong class="display-6">@ViewBag.TotalCustomers</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
+<a class="module-card" asp-controller="Employees" asp-action="Index"><h2>Empleados</h2><strong class="display-6">@ViewBag.TotalEmployees</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
+<a class="module-card" asp-controller="Orders" asp-action="Index"><h2>Pedidos</h2><strong class="display-6">@ViewBag.TotalOrders</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
+<a class="module-card" asp-controller="Products" asp-action="Index"><h2>Productos</h2><strong class="display-6">@ViewBag.TotalProducts</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
+<a class="module-card" asp-controller="Regions" asp-action="Index"><h2>Regiones</h2><strong class="display-6">@ViewBag.TotalRegions</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
+<a class="module-card" asp-controller="Shippers" asp-action="Index"><h2>Transportistas</h2><strong class="display-6">@ViewBag.TotalShippers</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
+<a class="module-card" asp-controller="Suppliers" asp-action="Index"><h2>Proveedores</h2><strong class="display-6">@ViewBag.TotalSuppliers</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
+<a class="module-card" asp-controller="Territories" asp-action="Index"><h2>Territorios</h2><strong class="display-6">@ViewBag.TotalTerritories</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
+<a class="module-card" asp-controller="UsStates" asp-action="Index"><h2>Estados</h2><strong class="display-6">@ViewBag.TotalUsStates</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
+<a class="module-card" asp-controller="OrderDetails" asp-action="Index"><h2>Detalles de pedidos</h2><strong class="display-6">@ViewBag.TotalOrderDetails</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
+<a class="module-card" asp-controller="EmployeeTerritories" asp-action="Index"><h2>Empleados y territorios</h2><strong class="display-6">@ViewBag.TotalEmployeeTerritories</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a></div>

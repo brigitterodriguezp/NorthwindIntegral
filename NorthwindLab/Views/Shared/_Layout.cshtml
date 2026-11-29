@@ -24,19 +24,31 @@
                         <li class="nav-item"><a class="nav-link @(controller == "Home" && action == "Index" ? "active" : "")" aria-current="@(controller == "Home" && action == "Index" ? "page" : null)" asp-controller="Home" asp-action="Index">Inicio</a></li>
                         <li class="nav-item"><a class="nav-link @(controller == "Customers" ? "active" : "")" aria-current="@(controller == "Customers" ? "page" : null)" asp-controller="Customers" asp-action="Index">Clientes</a></li>
                         <li class="nav-item"><a class="nav-link @(controller == "Products" ? "active" : "")" aria-current="@(controller == "Products" ? "page" : null)" asp-controller="Products" asp-action="Index">Productos</a></li>
-                    </ul>
+                    <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Todos los módulos</a><ul class="dropdown-menu dropdown-menu-end"><li><a class="dropdown-item" asp-controller="Categories" asp-action="Index">CategorÃ­as</a></li>
+<li><a class="dropdown-item" asp-controller="Customers" asp-action="Index">Clientes</a></li>
+<li><a class="dropdown-item" asp-controller="Employees" asp-action="Index">Empleados</a></li>
+<li><a class="dropdown-item" asp-controller="Orders" asp-action="Index">Pedidos</a></li>
+<li><a class="dropdown-item" asp-controller="Products" asp-action="Index">Productos</a></li>
+<li><a class="dropdown-item" asp-controller="Regions" asp-action="Index">Regiones</a></li>
+<li><a class="dropdown-item" asp-controller="Shippers" asp-action="Index">Transportistas</a></li>
+<li><a class="dropdown-item" asp-controller="Suppliers" asp-action="Index">Proveedores</a></li>
+<li><a class="dropdown-item" asp-controller="Territories" asp-action="Index">Territorios</a></li>
+<li><a class="dropdown-item" asp-controller="UsStates" asp-action="Index">Estados</a></li>
+<li><a class="dropdown-item" asp-controller="OrderDetails" asp-action="Index">Detalles de pedidos</a></li>
+<li><a class="dropdown-item" asp-controller="EmployeeTerritories" asp-action="Index">Empleados y territorios</a></li></ul></li></ul>
                 </div>
             </div>
         </nav>
     </header>
     <div class="shell page-shell">
         <div class="workspace-label"><span>ESPACIO DE TRABAJO</span><span>Northwind / @ViewData["Title"]</span></div>
-        <main id="main-content" class="content-panel" tabindex="-1">@RenderBody()</main>
+        <main id="main-content" class="content-panel" tabindex="-1">@if (TempData["Success"] is string success) { <div class="alert alert-success" role="status">@success</div> } @RenderBody()</main>
     </div>
-    <footer class="app-footer shell"><span>Northwind Lab <span class="footer-divider">/</span> Gestión de clientes y productos</span><a asp-controller="Home" asp-action="Privacy">Privacidad</a></footer>
+    <footer class="app-footer shell"><span>Northwind Lab <span class="footer-divider">/</span> Gestión integral de Northwind</span><a asp-controller="Home" asp-action="Privacy">Privacidad</a></footer>
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>
+
