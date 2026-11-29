@@ -16,18 +16,20 @@
 <th>@Html.DisplayNameFor(x => x.ShipPostalCode)</th>
 <th>@Html.DisplayNameFor(x => x.ShipCountry)</th><th>Acciones</th></tr></thead>
 <tbody>@foreach(var item in Model){<tr><td>@Html.DisplayFor(x => item.OrderId)</td>
-<td>@(item.Customer?.CompanyName.ToString() ?? "â€”")</td>
-<td>@(item.Employee?.LastName.ToString() ?? "â€”")</td>
+<td>@(item.Customer?.CompanyName.ToString() ?? "—")</td>
+<td>@(item.Employee?.LastName.ToString() ?? "—")</td>
 <td>@Html.DisplayFor(x => item.OrderDate)</td>
 <td>@Html.DisplayFor(x => item.RequiredDate)</td>
 <td>@Html.DisplayFor(x => item.ShippedDate)</td>
-<td>@(item.ShipViaNavigation?.CompanyName.ToString() ?? "â€”")</td>
+<td>@(item.ShipViaNavigation?.CompanyName.ToString() ?? "—")</td>
 <td>@Html.DisplayFor(x => item.Freight)</td>
 <td>@Html.DisplayFor(x => item.ShipName)</td>
 <td>@Html.DisplayFor(x => item.ShipAddress)</td>
 <td>@Html.DisplayFor(x => item.ShipCity)</td>
 <td>@Html.DisplayFor(x => item.ShipRegion)</td>
 <td>@Html.DisplayFor(x => item.ShipPostalCode)</td>
-<td>@Html.DisplayFor(x => item.ShipCountry)</td><td class="text-nowrap"><a asp-action="Details" asp-route-OrderId="@item.OrderId">Detalles</a> Â· <a asp-action="Edit" asp-route-OrderId="@item.OrderId">Editar</a> Â· <a asp-action="Delete" asp-route-OrderId="@item.OrderId">Eliminar</a></td></tr>}</tbody></table></div>
+<td>@Html.DisplayFor(x => item.ShipCountry)</td><td class="text-nowrap"><a asp-action="Details" asp-route-OrderId="@item.OrderId">Detalles</a> · <a asp-action="Edit" asp-route-OrderId="@item.OrderId">Editar</a> · <a asp-action="Delete" asp-route-OrderId="@item.OrderId">Eliminar</a></td></tr>}</tbody></table></div>
 @if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
 <partial name="_Pagination" />
+
+

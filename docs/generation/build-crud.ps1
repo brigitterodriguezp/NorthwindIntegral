@@ -1,4 +1,4 @@
-$ErrorActionPreference='Stop'
+﻿$ErrorActionPreference='Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
 $modules=@(
 @('Categories','Category','CategoryId','Categorías'),@('Customers','Customer','CustomerId','Clientes'),
@@ -158,3 +158,4 @@ public class ${name}Controller(NorthwindContext context) : CrudController
  $catalog+=@{Controller=$name;Title=$title;Entity=$entity}
 }
 $catalog | ConvertTo-Json | Set-Content docs/modules.json -Encoding UTF8
+

@@ -1,0 +1,534 @@
+﻿[
+    {
+        "Prueba":  "Categories listado máximo cinco",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Categories límite inferior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Categories límite superior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Categories formulario protegido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Customers listado máximo cinco",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Customers límite inferior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Customers límite superior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Customers formulario protegido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Employees listado máximo cinco",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Employees límite inferior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Employees límite superior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Employees formulario protegido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Orders listado máximo cinco",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Orders límite inferior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Orders límite superior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Orders formulario protegido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Products listado máximo cinco",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Products límite inferior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Products límite superior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Products formulario protegido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Regions listado máximo cinco",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Regions límite inferior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Regions límite superior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Regions formulario protegido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Shippers listado máximo cinco",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Shippers límite inferior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Shippers límite superior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Shippers formulario protegido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Suppliers listado máximo cinco",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Suppliers límite inferior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Suppliers límite superior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Suppliers formulario protegido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Territories listado máximo cinco",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Territories límite inferior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Territories límite superior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Territories formulario protegido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "UsStates listado máximo cinco",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "UsStates límite inferior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "UsStates límite superior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "UsStates formulario protegido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "OrderDetails listado máximo cinco",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "OrderDetails límite inferior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "OrderDetails límite superior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "OrderDetails formulario protegido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "EmployeeTerritories listado máximo cinco",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "EmployeeTerritories límite inferior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "EmployeeTerritories límite superior",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "EmployeeTerritories formulario protegido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Categories Create persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Categories clave recuperada",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Categories Details",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Categories Edit",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Categories Edit persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Customers Create persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Customers clave recuperada",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Customers Details",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Customers Edit",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Customers Edit persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Employees Create persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Employees clave recuperada",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Employees Details",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Employees Edit",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Employees Edit persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Regions Create persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Regions clave recuperada",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Regions Details",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Regions Edit",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Regions Edit persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Shippers Create persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Shippers clave recuperada",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Shippers Details",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Shippers Edit",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Shippers Edit persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Suppliers Create persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Suppliers clave recuperada",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Suppliers Details",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Suppliers Edit",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Suppliers Edit persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "UsStates Create persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "UsStates clave recuperada",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "UsStates Details",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "UsStates Edit",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "UsStates Edit persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Products Create persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Products clave recuperada",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Products Details",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Products Edit",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Products Edit persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Orders Create persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Orders clave recuperada",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Orders Details",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Orders Edit",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Orders Edit persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Territories Create persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Territories clave recuperada",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Territories Details",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Territories Edit",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Territories Edit persistido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "OrderDetails Create compuesto",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "OrderDetails Edit compuesto",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "OrderDetails persistencia",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Delete bloqueado por FK",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Clave compuesta duplicada",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Validación rango descuento",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "OrderDetails Delete",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "EmployeeTerritories Create",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "EmployeeTerritories Edit clave",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "EmployeeTerritories persistencia",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "EmployeeTerritories Delete",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Validación requerido",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Validación longitud",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Categories Delete",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Customers Delete",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Employees Delete",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Regions Delete",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Shippers Delete",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Suppliers Delete",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "UsStates Delete",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Products Delete",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Orders Delete",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Territories Delete",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Categories navegación dashboard",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Customers navegación dashboard",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Employees navegación dashboard",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Orders navegación dashboard",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Products navegación dashboard",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Regions navegación dashboard",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Shippers navegación dashboard",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Suppliers navegación dashboard",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "Territories navegación dashboard",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "UsStates navegación dashboard",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "OrderDetails navegación dashboard",
+        "Resultado":  "OK"
+    },
+    {
+        "Prueba":  "EmployeeTerritories navegación dashboard",
+        "Resultado":  "OK"
+    }
+]

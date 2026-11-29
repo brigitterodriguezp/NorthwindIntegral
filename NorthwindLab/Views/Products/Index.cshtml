@@ -13,13 +13,15 @@
 <th>@Html.DisplayNameFor(x => x.Discontinued)</th><th>Acciones</th></tr></thead>
 <tbody>@foreach(var item in Model){<tr><td>@Html.DisplayFor(x => item.ProductId)</td>
 <td>@Html.DisplayFor(x => item.ProductName)</td>
-<td>@(item.Supplier?.CompanyName.ToString() ?? "â€”")</td>
-<td>@(item.Category?.CategoryName.ToString() ?? "â€”")</td>
+<td>@(item.Supplier?.CompanyName.ToString() ?? "—")</td>
+<td>@(item.Category?.CategoryName.ToString() ?? "—")</td>
 <td>@Html.DisplayFor(x => item.QuantityPerUnit)</td>
 <td>@Html.DisplayFor(x => item.UnitPrice)</td>
 <td>@Html.DisplayFor(x => item.UnitsInStock)</td>
 <td>@Html.DisplayFor(x => item.UnitsOnOrder)</td>
 <td>@Html.DisplayFor(x => item.ReorderLevel)</td>
-<td>@Html.DisplayFor(x => item.Discontinued)</td><td class="text-nowrap"><a asp-action="Details" asp-route-ProductId="@item.ProductId">Detalles</a> Â· <a asp-action="Edit" asp-route-ProductId="@item.ProductId">Editar</a> Â· <a asp-action="Delete" asp-route-ProductId="@item.ProductId">Eliminar</a></td></tr>}</tbody></table></div>
+<td>@Html.DisplayFor(x => item.Discontinued)</td><td class="text-nowrap"><a asp-action="Details" asp-route-ProductId="@item.ProductId">Detalles</a> · <a asp-action="Edit" asp-route-ProductId="@item.ProductId">Editar</a> · <a asp-action="Delete" asp-route-ProductId="@item.ProductId">Eliminar</a></td></tr>}</tbody></table></div>
 @if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
 <partial name="_Pagination" />
+
+

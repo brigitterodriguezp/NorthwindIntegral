@@ -1,7 +1,10 @@
+﻿using System.Globalization;
 using Microsoft.EntityFrameworkCore;
 using NorthwindLab.Data;
 
 
+CultureInfo.DefaultThreadCurrentCulture = CultureInfo.GetCultureInfo("en-US");
+CultureInfo.DefaultThreadCurrentUICulture = CultureInfo.GetCultureInfo("es-EC");
 var builder = WebApplication.CreateBuilder(args);
 builder.Configuration.AddJsonFile("appsettings.Local.json", optional: true).AddEnvironmentVariables();
 
@@ -41,4 +44,5 @@ app.MapControllerRoute(
 
 
 app.Run();
+
 

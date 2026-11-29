@@ -2,5 +2,7 @@
 @{ ViewData["Title"] = "Eliminar Regiones"; }
 <h1>Eliminar Regiones</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
 <dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.RegionId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.RegionId)</dd>
-<dt class="col-sm-4">@Html.DisplayNameFor(x => x.RegionDescription)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.RegionDescription)</dd></dl><p>Confirma la eliminaciÃ³n. Las relaciones existentes pueden impedirla.</p><form asp-action="Delete" asp-route-RegionId="@Model.RegionId" method="post"><button class="btn btn-danger">Confirmar eliminaciÃ³n</button></form>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.RegionDescription)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.RegionDescription)</dd></dl><p>Confirma la eliminación. Las relaciones existentes pueden impedirla.</p><form asp-action="Delete" asp-route-RegionId="@Model.RegionId" method="post"><button class="btn btn-danger">Confirmar eliminación</button></form>
 <a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>
+
+

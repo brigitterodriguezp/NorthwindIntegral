@@ -24,6 +24,8 @@
 <td>@Html.DisplayFor(x => item.Country)</td>
 <td>@Html.DisplayFor(x => item.Phone)</td>
 <td>@Html.DisplayFor(x => item.Fax)</td>
-<td>@Html.DisplayFor(x => item.Homepage)</td><td class="text-nowrap"><a asp-action="Details" asp-route-SupplierId="@item.SupplierId">Detalles</a> Â· <a asp-action="Edit" asp-route-SupplierId="@item.SupplierId">Editar</a> Â· <a asp-action="Delete" asp-route-SupplierId="@item.SupplierId">Eliminar</a></td></tr>}</tbody></table></div>
+<td>@Html.DisplayFor(x => item.Homepage)</td><td class="text-nowrap"><a asp-action="Details" asp-route-SupplierId="@item.SupplierId">Detalles</a> · <a asp-action="Edit" asp-route-SupplierId="@item.SupplierId">Editar</a> · <a asp-action="Delete" asp-route-SupplierId="@item.SupplierId">Eliminar</a></td></tr>}</tbody></table></div>
 @if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
 <partial name="_Pagination" />
+
+

@@ -1,5 +1,5 @@
 ﻿@{ ViewData["Title"] = "Panel general"; }
-<div class="page-heading"><div><p class="text-primary fw-bold">NORTHWIND · ADMINISTRACIÓN</p><h1>Una vista completa de tu operación</h1><p>Catálogo, ventas, equipo y distribución. Explora los doce módulos de Northwind.</p></div></div><div class="module-grid"><a class="module-card" asp-controller="Categories" asp-action="Index"><h2>CategorÃ­as</h2><strong class="display-6">@ViewBag.TotalCategories</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
+<div class="page-heading"><div><p class="text-primary fw-bold">NORTHWIND · ADMINISTRACIÓN</p><h1>Una vista completa de tu operación</h1><p>Catálogo, ventas, equipo y distribución. Explora los doce módulos de Northwind.</p></div></div><div class="module-grid"><a class="module-card" asp-controller="Categories" asp-action="Index"><h2>Categorías</h2><strong class="display-6">@ViewBag.TotalCategories</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
 <a class="module-card" asp-controller="Customers" asp-action="Index"><h2>Clientes</h2><strong class="display-6">@ViewBag.TotalCustomers</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
 <a class="module-card" asp-controller="Employees" asp-action="Index"><h2>Empleados</h2><strong class="display-6">@ViewBag.TotalEmployees</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
 <a class="module-card" asp-controller="Orders" asp-action="Index"><h2>Pedidos</h2><strong class="display-6">@ViewBag.TotalOrders</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
@@ -11,3 +11,5 @@
 <a class="module-card" asp-controller="UsStates" asp-action="Index"><h2>Estados</h2><strong class="display-6">@ViewBag.TotalUsStates</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
 <a class="module-card" asp-controller="OrderDetails" asp-action="Index"><h2>Detalles de pedidos</h2><strong class="display-6">@ViewBag.TotalOrderDetails</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a>
 <a class="module-card" asp-controller="EmployeeTerritories" asp-action="Index"><h2>Empleados y territorios</h2><strong class="display-6">@ViewBag.TotalEmployeeTerritories</strong><p>registros en total</p><span class="module-link">Abrir módulo →</span></a></div>
+
+

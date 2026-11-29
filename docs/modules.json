@@ -1,6 +1,6 @@
 ﻿[
     {
-        "Title":  "CategorÃ­as",
+        "Title":  "Categorías",
         "Controller":  "Categories",
         "Entity":  "Category"
     },
@@ -60,3 +60,4 @@
         "Entity":  "EmployeeTerritory"
     }
 ]
+

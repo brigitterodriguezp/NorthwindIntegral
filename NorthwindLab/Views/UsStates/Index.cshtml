@@ -8,6 +8,8 @@
 <tbody>@foreach(var item in Model){<tr><td>@Html.DisplayFor(x => item.StateId)</td>
 <td>@Html.DisplayFor(x => item.StateName)</td>
 <td>@Html.DisplayFor(x => item.StateAbbr)</td>
-<td>@Html.DisplayFor(x => item.StateRegion)</td><td class="text-nowrap"><a asp-action="Details" asp-route-StateId="@item.StateId">Detalles</a> Â· <a asp-action="Edit" asp-route-StateId="@item.StateId">Editar</a> Â· <a asp-action="Delete" asp-route-StateId="@item.StateId">Eliminar</a></td></tr>}</tbody></table></div>
+<td>@Html.DisplayFor(x => item.StateRegion)</td><td class="text-nowrap"><a asp-action="Details" asp-route-StateId="@item.StateId">Detalles</a> · <a asp-action="Edit" asp-route-StateId="@item.StateId">Editar</a> · <a asp-action="Delete" asp-route-StateId="@item.StateId">Eliminar</a></td></tr>}</tbody></table></div>
 @if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
 <partial name="_Pagination" />
+
+

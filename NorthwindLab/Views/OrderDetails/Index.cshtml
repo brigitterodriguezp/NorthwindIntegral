@@ -6,10 +6,12 @@
 <th>@Html.DisplayNameFor(x => x.UnitPrice)</th>
 <th>@Html.DisplayNameFor(x => x.Quantity)</th>
 <th>@Html.DisplayNameFor(x => x.Discount)</th><th>Acciones</th></tr></thead>
-<tbody>@foreach(var item in Model){<tr><td>@(item.Order?.OrderId.ToString() ?? "â€”")</td>
-<td>@(item.Product?.ProductName.ToString() ?? "â€”")</td>
+<tbody>@foreach(var item in Model){<tr><td>@(item.Order?.OrderId.ToString() ?? "—")</td>
+<td>@(item.Product?.ProductName.ToString() ?? "—")</td>
 <td>@Html.DisplayFor(x => item.UnitPrice)</td>
 <td>@Html.DisplayFor(x => item.Quantity)</td>
-<td>@Html.DisplayFor(x => item.Discount)</td><td class="text-nowrap"><a asp-action="Details" asp-route-OrderId="@item.OrderId" asp-route-ProductId="@item.ProductId">Detalles</a> Â· <a asp-action="Edit" asp-route-OrderId="@item.OrderId" asp-route-ProductId="@item.ProductId">Editar</a> Â· <a asp-action="Delete" asp-route-OrderId="@item.OrderId" asp-route-ProductId="@item.ProductId">Eliminar</a></td></tr>}</tbody></table></div>
+<td>@Html.DisplayFor(x => item.Discount)</td><td class="text-nowrap"><a asp-action="Details" asp-route-OrderId="@item.OrderId" asp-route-ProductId="@item.ProductId">Detalles</a> · <a asp-action="Edit" asp-route-OrderId="@item.OrderId" asp-route-ProductId="@item.ProductId">Editar</a> · <a asp-action="Delete" asp-route-OrderId="@item.OrderId" asp-route-ProductId="@item.ProductId">Eliminar</a></td></tr>}</tbody></table></div>
 @if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
 <partial name="_Pagination" />
+
+

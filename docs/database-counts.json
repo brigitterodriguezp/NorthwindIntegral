@@ -1,0 +1,50 @@
+﻿[
+    {
+        "Table":  "categories",
+        "Count":  8
+    },
+    {
+        "Table":  "customers",
+        "Count":  91
+    },
+    {
+        "Table":  "employee_territories",
+        "Count":  49
+    },
+    {
+        "Table":  "employees",
+        "Count":  9
+    },
+    {
+        "Table":  "order_details",
+        "Count":  2155
+    },
+    {
+        "Table":  "orders",
+        "Count":  830
+    },
+    {
+        "Table":  "products",
+        "Count":  77
+    },
+    {
+        "Table":  "region",
+        "Count":  4
+    },
+    {
+        "Table":  "shippers",
+        "Count":  6
+    },
+    {
+        "Table":  "suppliers",
+        "Count":  29
+    },
+    {
+        "Table":  "territories",
+        "Count":  53
+    },
+    {
+        "Table":  "us_states",
+        "Count":  51
+    }
+]

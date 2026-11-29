@@ -1,4 +1,4 @@
-@{ int page = ViewBag.Page; int pages = ViewBag.Pages; int total = ViewBag.Total; }
+﻿@{ int page = ViewBag.Page; int pages = ViewBag.Pages; int total = ViewBag.Total; }
 <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 my-4">
     <p class="mb-0">Página @(page) de @pages · @total registros · 5 por página</p>
     <nav aria-label="Paginación"><ul class="pagination mb-0">
@@ -10,3 +10,4 @@
         <li class="page-item @(page == pages ? "disabled" : "")"><a class="page-link" asp-action="Index" asp-route-page="@(page + 1)">Siguiente</a></li>
     </ul></nav>
 </div>
+

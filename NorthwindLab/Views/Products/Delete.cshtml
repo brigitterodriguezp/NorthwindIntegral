@@ -3,12 +3,15 @@
 <h1>Eliminar Productos</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
 <dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.ProductId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ProductId)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.ProductName)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ProductName)</dd>
-<dt class="col-sm-4">@Html.DisplayNameFor(x => x.SupplierId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.SupplierId)</dd>
-<dt class="col-sm-4">@Html.DisplayNameFor(x => x.CategoryId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.CategoryId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.SupplierId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.SupplierId) · @(Model.Supplier?.CompanyName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.CategoryId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.CategoryId) · @(Model.Category?.CategoryName)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.QuantityPerUnit)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.QuantityPerUnit)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.UnitPrice)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.UnitPrice)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.UnitsInStock)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.UnitsInStock)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.UnitsOnOrder)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.UnitsOnOrder)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.ReorderLevel)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ReorderLevel)</dd>
-<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Discontinued)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Discontinued)</dd></dl><p>Confirma la eliminaciÃ³n. Las relaciones existentes pueden impedirla.</p><form asp-action="Delete" asp-route-ProductId="@Model.ProductId" method="post"><button class="btn btn-danger">Confirmar eliminaciÃ³n</button></form>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.Discontinued)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Discontinued)</dd></dl><p>Confirma la eliminación. Las relaciones existentes pueden impedirla.</p><form asp-action="Delete" asp-route-ProductId="@Model.ProductId" method="post"><button class="btn btn-danger">Confirmar eliminación</button></form>
 <a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>
+
+
+

@@ -33,7 +33,9 @@
 <td>@Html.DisplayFor(x => item.HomePhone)</td>
 <td>@Html.DisplayFor(x => item.Extension)</td>
 <td>@Html.DisplayFor(x => item.Notes)</td>
-<td>@(item.ReportsToNavigation?.LastName.ToString() ?? "â€”")</td>
-<td>@Html.DisplayFor(x => item.PhotoPath)</td><td class="text-nowrap"><a asp-action="Details" asp-route-EmployeeId="@item.EmployeeId">Detalles</a> Â· <a asp-action="Edit" asp-route-EmployeeId="@item.EmployeeId">Editar</a> Â· <a asp-action="Delete" asp-route-EmployeeId="@item.EmployeeId">Eliminar</a></td></tr>}</tbody></table></div>
+<td>@(item.ReportsToNavigation?.LastName.ToString() ?? "—")</td>
+<td>@Html.DisplayFor(x => item.PhotoPath)</td><td class="text-nowrap"><a asp-action="Details" asp-route-EmployeeId="@item.EmployeeId">Detalles</a> · <a asp-action="Edit" asp-route-EmployeeId="@item.EmployeeId">Editar</a> · <a asp-action="Delete" asp-route-EmployeeId="@item.EmployeeId">Eliminar</a></td></tr>}</tbody></table></div>
 @if(!Model.Any()){<p>No hay registros. Puedes crear el primero.</p>}
 <partial name="_Pagination" />
+
+

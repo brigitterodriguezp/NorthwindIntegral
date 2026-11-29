@@ -148,7 +148,6 @@ public partial class NorthwindContext : DbContext
 
             entity.HasMany(d => d.Territories).WithMany(p => p.Employees)
                 .UsingEntity<EmployeeTerritory>(
-                    "EmployeeTerritory",
                     r => r.HasOne(x => x.Territory).WithMany()
                         .HasForeignKey("TerritoryId")
                         .OnDelete(DeleteBehavior.ClientSetNull)
@@ -402,4 +401,5 @@ public partial class NorthwindContext : DbContext
 
     partial void OnModelCreatingPartial(ModelBuilder modelBuilder);
 }
+
 

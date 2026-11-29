@@ -1,4 +1,4 @@
-$ErrorActionPreference='Stop'
+﻿$ErrorActionPreference='Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
 $context=Get-Content NorthwindLab/Data/NorthwindContext.cs -Raw -Encoding UTF8
 foreach($module in (Get-Content docs/modules.json -Raw -Encoding UTF8 | ConvertFrom-Json)){
@@ -19,3 +19,4 @@ foreach($module in (Get-Content docs/modules.json -Raw -Encoding UTF8 | ConvertF
  $s=[regex]::Replace($s,'(    public (?:virtual )?(?:ICollection<[^>]+>|Category\??|Supplier\??|Customer\??|Employee\??|Order\??|Product\??|Shipper\??|Region\??|Territory\??) \w+ \{)','    [Microsoft.AspNetCore.Mvc.ModelBinding.Validation.ValidateNever]'+"`n"+'$1')
  Set-Content $file ('using System.ComponentModel.DataAnnotations;'+"`n"+$s) -Encoding UTF8
 }
+

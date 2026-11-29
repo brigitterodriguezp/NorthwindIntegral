@@ -16,6 +16,9 @@
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.HomePhone)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.HomePhone)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.Extension)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Extension)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.Notes)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Notes)</dd>
-<dt class="col-sm-4">@Html.DisplayNameFor(x => x.ReportsTo)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ReportsTo)</dd>
-<dt class="col-sm-4">@Html.DisplayNameFor(x => x.PhotoPath)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.PhotoPath)</dd></dl><p>Confirma la eliminaciÃ³n. Las relaciones existentes pueden impedirla.</p><form asp-action="Delete" asp-route-EmployeeId="@Model.EmployeeId" method="post"><button class="btn btn-danger">Confirmar eliminaciÃ³n</button></form>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.ReportsTo)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ReportsTo) · @(Model.ReportsToNavigation?.LastName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.PhotoPath)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.PhotoPath)</dd></dl><p>Confirma la eliminación. Las relaciones existentes pueden impedirla.</p><form asp-action="Delete" asp-route-EmployeeId="@Model.EmployeeId" method="post"><button class="btn btn-danger">Confirmar eliminación</button></form>
 <a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>
+
+
+

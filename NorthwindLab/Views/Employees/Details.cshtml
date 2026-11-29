@@ -16,6 +16,8 @@
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.HomePhone)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.HomePhone)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.Extension)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Extension)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.Notes)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Notes)</dd>
-<dt class="col-sm-4">@Html.DisplayNameFor(x => x.ReportsTo)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ReportsTo)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.ReportsTo)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ReportsTo) · @(Model.ReportsToNavigation?.LastName)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.PhotoPath)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.PhotoPath)</dd></dl><a asp-action="Edit" asp-route-EmployeeId="@Model.EmployeeId" class="btn btn-primary">Editar</a>
 <a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>
+
+

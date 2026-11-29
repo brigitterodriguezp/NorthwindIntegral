@@ -42,18 +42,24 @@ public class EmployeeTerritoriesController(NorthwindContext context) : CrudContr
     }
     public async Task<IActionResult> Edit(short EmployeeId, string TerritoryId)
     {
+        ViewBag.OriginalEmployeeId = EmployeeId; ViewBag.OriginalTerritoryId = TerritoryId;
         var row = await _context.EmployeeTerritories.FirstOrDefaultAsync(x => x.EmployeeId == EmployeeId && x.TerritoryId == TerritoryId);
         if (row == null) return NotFound();
         await Lists(row); return View(row);
     }
     [HttpPost, ValidateAntiForgeryToken]
-    public async Task<IActionResult> Edit(short EmployeeId, string TerritoryId, [Bind("EmployeeId,TerritoryId")] EmployeeTerritory row)
+    public async Task<IActionResult> Edit(short originalEmployeeId, string originalTerritoryId, [Bind("EmployeeId,TerritoryId")] EmployeeTerritory row)
     {
-        var existing = await _context.EmployeeTerritories.FirstOrDefaultAsync(x => x.EmployeeId == EmployeeId && x.TerritoryId == TerritoryId);
+        ViewBag.OriginalEmployeeId = originalEmployeeId; ViewBag.OriginalTerritoryId = originalTerritoryId;
+        var existing = await _context.EmployeeTerritories.FirstOrDefaultAsync(x => x.EmployeeId == originalEmployeeId && x.TerritoryId == originalTerritoryId);
         if (existing == null) return NotFound();
         if (ModelState.IsValid)
         {
-            
+            if (existing.EmployeeId != row.EmployeeId || existing.TerritoryId != row.TerritoryId)
+            {
+                _context.Remove(existing);
+                _context.Add(row);
+            }
             if (await SaveAsync(_context)) return RedirectToAction(nameof(Index));
         }
         await Lists(row); return View(row);
@@ -73,3 +79,4 @@ public class EmployeeTerritoriesController(NorthwindContext context) : CrudContr
         return View(row);
     }
 }
+

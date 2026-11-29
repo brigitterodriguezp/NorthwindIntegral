@@ -4,8 +4,9 @@
 <form asp-action="Create" asp-route-OrderId="@Model.OrderId" asp-route-ProductId="@Model.ProductId" method="post"><div asp-validation-summary="All" class="text-danger" role="alert"></div>
 <div class="row"><div class="col-md-6 mb-3"><label class="form-label" asp-for="OrderId"></label><select class="form-select" asp-for="OrderId" asp-items="ViewBag.OrderId"><option value="">Seleccionar</option></select><span class="text-danger" asp-validation-for="OrderId"></span></div>
 <div class="col-md-6 mb-3"><label class="form-label" asp-for="ProductId"></label><select class="form-select" asp-for="ProductId" asp-items="ViewBag.ProductId"><option value="">Seleccionar</option></select><span class="text-danger" asp-validation-for="ProductId"></span></div>
-<div class="col-md-6 mb-3"><label class="form-label" asp-for="UnitPrice"></label><input type="number" step="0.001" class="form-control" asp-for="UnitPrice" /><span class="text-danger" asp-validation-for="UnitPrice"></span></div>
+<div class="col-md-6 mb-3"><label class="form-label" asp-for="UnitPrice"></label><input type="number" step="0.01" class="form-control" asp-for="UnitPrice" /><span class="text-danger" asp-validation-for="UnitPrice"></span></div>
 <div class="col-md-6 mb-3"><label class="form-label" asp-for="Quantity"></label><input class="form-control" asp-for="Quantity" /><span class="text-danger" asp-validation-for="Quantity"></span></div>
 <div class="col-md-6 mb-3"><label class="form-label" asp-for="Discount"></label><input type="number" step="0.001" class="form-control" asp-for="Discount" /><span class="text-danger" asp-validation-for="Discount"></span></div></div>
 <button class="btn btn-primary" type="submit">Guardar</button> <a asp-action="Index" class="btn btn-outline-secondary">Volver al listado</a></form>
 @section Scripts { <partial name="_ValidationScriptsPartial" /> }
+

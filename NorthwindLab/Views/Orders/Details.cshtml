@@ -2,12 +2,12 @@
 @{ ViewData["Title"] = "Detalles de Pedidos"; }
 <h1>Detalles de Pedidos</h1><div asp-validation-summary="All" class="text-danger" role="alert"></div>
 <dl class="row"><dt class="col-sm-4">@Html.DisplayNameFor(x => x.OrderId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.OrderId)</dd>
-<dt class="col-sm-4">@Html.DisplayNameFor(x => x.CustomerId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.CustomerId)</dd>
-<dt class="col-sm-4">@Html.DisplayNameFor(x => x.EmployeeId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.EmployeeId)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.CustomerId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.CustomerId) · @(Model.Customer?.CompanyName)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.EmployeeId)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.EmployeeId) · @(Model.Employee?.LastName)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.OrderDate)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.OrderDate)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.RequiredDate)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.RequiredDate)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.ShippedDate)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ShippedDate)</dd>
-<dt class="col-sm-4">@Html.DisplayNameFor(x => x.ShipVia)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ShipVia)</dd>
+<dt class="col-sm-4">@Html.DisplayNameFor(x => x.ShipVia)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ShipVia) · @(Model.ShipViaNavigation?.CompanyName)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.Freight)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.Freight)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.ShipName)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ShipName)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.ShipAddress)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ShipAddress)</dd>
@@ -16,3 +16,5 @@
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.ShipPostalCode)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ShipPostalCode)</dd>
 <dt class="col-sm-4">@Html.DisplayNameFor(x => x.ShipCountry)</dt><dd class="col-sm-8">@Html.DisplayFor(x => x.ShipCountry)</dd></dl><a asp-action="Edit" asp-route-OrderId="@Model.OrderId" class="btn btn-primary">Editar</a>
 <a class="btn btn-outline-secondary mt-3" asp-action="Index">Volver al listado</a>
+
+
